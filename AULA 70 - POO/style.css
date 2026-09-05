@@ -1,0 +1,140 @@
+@charset "UTF-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  border: none;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#calculo {
+  width: min(360px, 100%);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 18px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.28);
+}
+
+.nome {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.nome p {
+  color: #0f172a;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+div.display {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+}
+
+.display {
+  width: 100%;
+  min-height: 72px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  overflow-x: auto;
+  padding: 14px 16px;
+  color: #ecfdf5;
+  background: #0f2e26;
+  border: 1px solid #1f5e4a;
+  border-radius: 12px;
+  font-family: "Courier New", monospace;
+  font-size: 2rem;
+  font-weight: bold;
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.32);
+}
+
+.teclas {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.tecla {
+  width: 100%;
+  height: 58px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #1e293b;
+  background: #e2e8f0;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 3px 0 #94a3b8;
+  transition: transform 0.15s ease, background-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.tecla:hover {
+  background: #cbd5e1;
+  transform: translateY(-2px);
+}
+
+.tecla:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #94a3b8;
+}
+
+.teclaOp {
+  color: #ffffff;
+  background: #ef4444 !important;
+  border-color: #dc2626 !important;
+  box-shadow: 0 3px 0 #991b1b;
+}
+
+.teclaOp:hover {
+  background: #dc2626 !important;
+}
+
+.res {
+  color: #ffffff;
+  background: #2563eb !important;
+  border-color: #1d4ed8 !important;
+  box-shadow: 0 3px 0 #1e3a8a;
+}
+
+.res:hover {
+  background: #1d4ed8 !important;
+}
+
+@media (max-width: 400px) {
+  #calculo {
+    padding: 16px;
+  }
+
+  .tecla {
+    height: 52px;
+  }
+
+  .display {
+    font-size: 1.7rem;
+  }
+}
